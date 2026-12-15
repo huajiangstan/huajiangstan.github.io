@@ -11,3 +11,7 @@
 .prose-reading .article{line-height:1.9}.attachments img{display:block;max-width:100%;height:auto;margin:12px 0}.prose-reading .article>div:first-of-type{overflow-wrap:anywhere}
 
 .reading.short-reading{display:block}.short-reading .article{max-width:78ch;margin-inline:auto}
+
+.minutes-section>div{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.9}.minutes-section h3{font-size:.95em;color:var(--muted,#68756c)}
+
+.minutes-table-wrap{overflow-x:auto;margin:1em 0}.minutes-table{border-collapse:collapse;width:100%;font-size:.92em}.minutes-table td{border:1px solid #9aa59d;padding:.55em;vertical-align:top;min-width:2em}.minutes-section p{margin:.7em 0}.minutes-decision{font-weight:bold;border-inline-start:3px solid #bd9852;padding-inline-start:.7em}
